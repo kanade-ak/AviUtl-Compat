@@ -1,0 +1,8 @@
+#pragma once
+
+#define AVIUTL1COMPAT_NAME L"AviUtl1Compat"
+#define AVIUTL1COMPAT_VERSION L"0.1.0"
+#define AVIUTL1COMPAT_PROTOCOL_VERSION 1
+
+#define AVIUTL1COMPAT_SCAN_SCHEMA "aviutl1compat.scan.v1"
+
